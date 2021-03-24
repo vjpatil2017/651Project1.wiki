@@ -1,1 +1,1 @@
-Welcome to the 651Project1 wiki!
+Proposal: [https://github.com/vjpatil2017/651Project1/wiki/Proposal](https://github.com/vjpatil2017/651Project1/wiki/Proposal)
