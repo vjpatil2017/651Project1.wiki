@@ -22,11 +22,10 @@ For example When the user clicks on the flower category user will get all flower
 
 ## UI Mockup Screen - 
 
-1. Login Screen with FB account at Home screen of app 
+ 
+![Login Page](https://github.com/vjpatil2017/651Project1/blob/master/1.png)
+![Category](https://github.com/vjpatil2017/651Project1/blob/master/2.png)
+![Share pics](https://github.com/vjpatil2017/651Project1/blob/master/3.png)
+ 
 
 
-2. Different category on left or top and view of few images with one category selected 
-
-3. Only one image showing in full view with sharing icon of Twitter/Instagram 
-
-4. Sample Google data store images screenshot
