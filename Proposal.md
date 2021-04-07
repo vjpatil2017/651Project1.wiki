@@ -24,7 +24,7 @@ For example When the user clicks on the flower category user will get all flower
 
  
 ![Login Page](https://github.com/vjpatil2017/651Project1/blob/master/1.png)
-![Category](https://github.com/vjpatil2017/651Project1/blob/master/Screen%20Shot%202021-04-06%20at%208.10.40%20PM.png)
+![Category](https://github.com/vjpatil2017/651Project1/blob/master/Screen%20Shot%202021-04-06%20at%209.40.37%20PM.png)
 ![Share pics](https://github.com/vjpatil2017/651Project1/blob/master/Screen%20Shot%202021-04-06%20at%209.40.37%20PM.png)
  
 
