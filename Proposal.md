@@ -25,7 +25,7 @@ For example When the user clicks on the Nature category user will get all nature
 
  
 ![Login Page](https://github.com/vjpatil2017/651Project1/blob/master/1.png)
-![Category](https://github.com/vjpatil2017/651Project1/blob/master/Screen%20Shot%202021-04-06%20at%209.40.37%20PM.png)
+![Category](https://github.com/vjpatil2017/651Project1/blob/master/Screen%20Shot%202021-04-19%20at%2012.50.52%20PM.png)
 ![Share pics](https://github.com/vjpatil2017/651Project1/blob/master/Screen%20Shot%202021-04-06%20at%209.40.17%20PM.png)
  
 
