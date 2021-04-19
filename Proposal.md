@@ -8,7 +8,7 @@
 
 ## Purpose - 
 This Project will retrieve photos of the user from their Facebook account. Google SaaS computer vision APIs will be used to get the labels of images and store them in Google DataStore  along with URLs of respective images. 
-The app will have a PRE-DEFINED categories for the images such as Nature,Animals and Others. When a user clicks on a certain category they will get all the images based on that category. 
+<p>The app will have a PRE-DEFINED categories for the images such as Nature,Animals and Others. When a user clicks on a certain category they will get all the images based on that category.</p> 
 For example When the user clicks on the Nature category user will get all nature based images associated with the user's Facebook account. Here the user will have an option to share images on other social media platforms like Twitter, Instagram, etc with Google datastore image url.
 
 * Database - Google DataStore
